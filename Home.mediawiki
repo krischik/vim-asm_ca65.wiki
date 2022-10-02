@@ -4,7 +4,7 @@ This is a mirror of http://www.vim.org/scripts/script.php?script_id=6029
 
 == Description ==
 
-This is a syntax bundle for the FX-602P series of pocket calculators. It is uses the syntax by the FX-603P serial interface and has optional support for the syntax used by FP-10 printer.
+Provides a Vim syntax-highlighting plugin, auto-indent plugin, and filetype plugin for the ca65 assembly language..
 
 == Installation ==
 
