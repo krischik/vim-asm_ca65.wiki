@@ -1,6 +1,6 @@
-= FX-602P Bundle =
+= 6029 MOS 6502 Assembler =
 
-This is a mirror of http://www.vim.org/scripts/script.php?script_id=6031
+This is a mirror of http://www.vim.org/scripts/script.php?script_id=6029
 
 == Description ==
 
@@ -8,11 +8,11 @@ This is a syntax bundle for the FX-602P series of pocket calculators. It is uses
 
 == Installation ==
 
-Install from https://github.com/krischik/vim-fx602p using dein (https://github.com/Shougo/dein.vim) or similar:
+Install from https://github.com/krischik/vim-asm_ca65 using dein (https://github.com/Shougo/dein.vim) or similar:
 
 {{code|lang=vim|
 call dein#begin('$HOME/vimfiles/bundles')
-call dein#add('krischik/vim-fx602p')
+call dein#add('krischik/vim-asm_ca65')
 call dein#end()
 call dein#install()
 }}
@@ -20,19 +20,19 @@ call dein#install()
 == References ==
 
 {|
-|+ FX-602P Bundle
+|+ 6029 MOS 6502 Assembler
 |-
-| Vim-Script	|| https://www.vim.org/scripts/script.php?script_id=6031
+| Vim-Script	|| https://www.vim.org/scripts/script.php?script_id=6029
 |-
-| Source	|| https://github.com/krischik/vim-fx602p
+| Source	|| https://github.com/krischik/vim-asm_ca65
 |-
-| Wiki		|| https://github.com/krischik/vim-fx602p/wiki
+| Wiki		|| https://github.com/krischik/vim-asm_ca65/wiki
 |-
-| Releases	|| https://github.com/krischik/vim-fx602p/releases
+| Releases	|| https://github.com/krischik/vim-asm_ca65/releases
 |-
-| Issues	|| https://github.com/krischik/vim-fx602p/issues
+| Issues	|| https://github.com/krischik/vim-asm_ca65/issues
 |-
-| Discussions	|| https://github.com/krischik/vim-fx602p/discussions
+| Discussions	|| https://github.com/krischik/vim-asm_ca65/discussions
 |}
 
 ==Comments==
