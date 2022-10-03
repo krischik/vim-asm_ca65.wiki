@@ -10,12 +10,10 @@ Provides a Vim syntax-highlighting plugin, auto-indent plugin, and filetype plug
 
 Install from https://github.com/krischik/vim-asm_ca65 using dein (https://github.com/Shougo/dein.vim) or similar:
 
-{{code|lang=vim|
-call dein#begin('$HOME/vimfiles/bundles')
-call dein#add('krischik/vim-asm_ca65')
-call dein#end()
-call dein#install()
-}}
+ call dein#begin('$HOME/vimfiles/bundles')
+ call dein#add('krischik/vim-asm_ca65')
+ call dein#end()
+ call dein#install()
 
 == References ==
 
